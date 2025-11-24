@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ne">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BTL BG LINK PVT. LTD - Grocery Sales</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #f5f5f5;
+        }
+        header {
+            background: #2b7a78;
+            padding: 20px;
+            text-align: center;
+            color: white;
+        }
+        nav {
+            background: #17252A;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: #fff;
+            padding: 12px 20px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav a:hover {
+            background: #3AAFA9;
+        }
+        .container {
+            padding: 20px;
+        }
+        h2 {
+            color: #2b7a78;
+            text-align: center;
+        }
+        .products {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+            padding: 20px;
+        }
+        .card {
+            background: white;
+            border-radius: 10px;
+            padding: 15px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+            text-align: center;
+        }
+        .card img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+        .card button {
+            margin-top: 10px;
+            padding: 8px 15px;
+            background: #3AAFA9;
+            border: none;
+            color: #fff;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        .card button:hover {
+            background: #2b7a78;
+        }
+
+        footer {
+            background: #17252A;
+            padding: 20px;
+            text-align: center;
+            color: white;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>BTL BG LINK PVT. LTD</h1>
+    <p>Butwal-9 • खाद्यान्न आपूर्ति तथा बिक्री सेवा</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#products">Products</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<div class="container">
+    <h2 id="products">Our Grocery Products</h2>
+
+    <div class="products">
+
+        <div class="card">
+            <img src="https://i.imgur.com/kbF8m1n.jpg" alt="Dal">
+            <h3>Dal (दाल)</h3>
+            <p>High Quality Lentils</p>
+            <button>Order Now</button>
+        </div>
+
+        <div class="card">
+            <img src="https://i.imgur.com/vmvzL4R.jpg" alt="Rice">
+            <h3>Rice (चामल)</h3>
+            <p>Premium Quality Rice</p>
+            <button>Order Now</button>
+        </div>
+
+        <div class="card">
+            <img src="https://i.imgur.com/a8y1x1E.jpg" alt="Salt">
+            <h3>Salt (नुन)</h3>
+            <p>Iodized Salt</p>
+            <button>Order Now</button>
+        </div>
+
+        <div class="card">
+            <img src="https://i.imgur.com/9mDq8dC.jpg" alt="Oil">
+            <h3>Oil (तेल)</h3>
+            <p>Refined Cooking Oil</p>
+            <button>Order Now</button>
+        </div>
+
+        <div class="card">
+            <img src="https://i.imgur.com/8rQh8xd.jpg" alt="Aata">
+            <h3>Aata (अट्टा)</h3>
+            <p>Fresh Wheat Flour</p>
+            <button>Order Now</button>
+        </div>
+
+        <div class="card">
+            <img src="https://i.imgur.com/CZ3Cxxa.jpg" alt="Maida">
+            <h3>Maida (मैदा)</h3>
+            <p>Fine Refined Flour</p>
+            <button>Order Now</button>
+        </div>
+
+    </div>
+</div>
+
+<footer id="contact">
+    <h3>Contact Us</h3>
+    <p>BTL BG LINK PVT. LTD, Butwal-9</p>
+    <p>Phone: 98XXXXXXXX</p>
+    <p>Email: info@btlbglink.com</p>
+</footer>
+
+</body>
+</html>
